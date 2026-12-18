@@ -266,7 +266,7 @@ _fzf_compgen_dir() {
 }
 
 # FZF Git Integration
-source ${XDG_CONFIG_HOME}/fzf-git.sh/fzf-git.sh
+source ${XDG_CONFIG_HOME}/fzf-git.sh
 
 # FZF Preview
 export FZF_CTRL_T_OPTS="--preview 'bat -n --color=always --line-range :500 {}'"
@@ -318,6 +318,3 @@ export PATH="$PATH:$HOME/.rvm/bin"
 # Python
 eval "$(pyenv init -)"
 eval "$(pyenv virtualenv-init -)"
-
-# Sensitive part
-source ~/.preplyrc

@@ -15,11 +15,6 @@
 [difftool]
     prompt = false
     trustExitCode = true
-[yurii]
-	rochniak = Yurii Rochniak
-[user]
-	email = yrochnyak@gmail.com
-	name = Yurii Rochniak
 [push]
 	default = matching
 [alias]
@@ -33,3 +28,10 @@
 	textconv = sops -d
 [init]
 	defaultBranch = main
+[user]
+	email = yrochnyak@gmail.com
+	name = Yurii Rochniak
+#[includeIf "gitdir:~/<CORPORATION_NAME>/"]
+#    path = ~/.gitconfig-<CORPORATION_NAME>
+#[init]
+#	templateDir = /Users/yrochniak/.git-template
